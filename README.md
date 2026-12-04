@@ -65,6 +65,28 @@ Install: `uv tool install browser-use==1.0.4`, then unzip and copy `flow-browser
 
 Turn remote debugging off when you're done.
 
+## Google Flow with Google Antigravity (agy): skill + guard scripts
+
+The skill and guard scripts from TechGyro's "2 AI short films with Google Antigravity + Flow (honest cost test)" video.
+Antigravity drives your own open Google Flow project in Chrome through the `browser-use` CLI. Before every paid clip, the
+scripts check that the references and start frame are actually attached. Flow sometimes drops them silently, and the
+take then spends credits on the wrong character.
+
+- [Download the skill ZIP](releases/flow-antigravity.zip)
+- Unpacked: [`antigravity/flow-antigravity/`](antigravity/flow-antigravity/). Its README lists every file.
+
+Install (Windows): `uv tool install browser-use==1.0.4`, then unzip `flow-antigravity/` into your Antigravity workspace
+(for example `skills/flow-antigravity/`).
+
+1. In Chrome, open `chrome://inspect/#remote-debugging` and turn remote debugging on. Open your Flow project.
+2. Double-click `start-browser.cmd` once, from File Explorer, and click **Allow** in Chrome. Keep that window open.
+3. In Antigravity: "Read skills/flow-antigravity/FLOW-SKILL.md and follow it exactly. My Google Flow project is open in
+   Chrome and remote debugging is on. Make the reference sheets first and show me. Ask me before spending any credits."
+
+On a Google AI Pro *trial*, Antigravity offers only Gemini 4 Hydrogen; the Gemini 4 Carbon/Neon and Claude models need
+paid Google AI Pro. Flow video clips cost Flow credits, which come with Google AI Pro / Ultra. Turn remote debugging off
+when you're done.
+
 ## Google Flow Tools Manager (userscript)
 
 A browser userscript for Google Flow's **Tools** page (My Tools, Community, Templates). If you build tools in Flow, every
